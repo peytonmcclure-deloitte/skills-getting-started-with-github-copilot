@@ -129,8 +129,8 @@ In new project developments, it's often helpful to have some realistic looking f
          "max_participants": 20,
          "participants": ["emma@mergington.edu", "sophia@mergington.edu"]
       },
-      "Gym Class": {
-         "description": "Physical education and sports activities",
+      "Art Class": {
+         "description": "Explore drawing, painting, and other visual arts",
          "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
          "max_participants": 30,
          "participants": ["john@mergington.edu", "olivia@mergington.edu"]
