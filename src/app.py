@@ -38,6 +38,36 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    },
+    "Soccer Team": {
+        "description": "Team practices and matches for soccer enthusiasts",
+        "schedule": "Mondays and Wednesdays, 4:00 PM - 5:30 PM",
+        "max_participants": 18,
+        "participants": ["alex@mergington.edu", "nina@mergington.edu"]
+    },
+    "Basketball Squad": {
+        "description": "Indoor basketball practices and friendly games",
+        "schedule": "Tuesdays and Thursdays, 4:30 PM - 6:00 PM",
+        "max_participants": 12,
+        "participants": ["maria@mergington.edu"]
+    },
+    "Swimming Club": {
+        "description": "Swim training and stroke improvement sessions",
+        "schedule": "Wednesdays and Fridays, 3:30 PM - 5:00 PM",
+        "max_participants": 20,
+        "participants": ["liam@mergington.edu"]
+    },
+    "Tennis Lessons": {
+        "description": "Tennis coaching for all skill levels",
+        "schedule": "Mondays and Thursdays, 5:00 PM - 6:30 PM",
+        "max_participants": 10,
+        "participants": ["sophia@mergington.edu"]
+    },
+    "Volleyball Club": {
+        "description": "Indoor volleyball drills and matches",
+        "schedule": "Fridays, 4:00 PM - 5:30 PM",
+        "max_participants": 15,
+        "participants": ["jack@mergington.edu"]
     }
 }
 
